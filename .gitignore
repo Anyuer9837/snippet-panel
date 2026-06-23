@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# CodeBuddy
+.codebuddy/
+
+# Logs
+log/
+*.log
+
+# Data
+data/
+*.json
+
+# Virtual environment
+venv/
+
+# macOS
+.DS_Store
